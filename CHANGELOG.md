@@ -21,6 +21,11 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.8 (2026-12-01)
+
+- New: the speed and speed-limit bubble snaps flush to the screen's edges and corners when you drop it near one, instead of floating loose.
+- New: in Direct mode, turn-by-turn directions (the distance and street for the next turn) can now come from WazeMod, not only Google Maps.
+
 ### 0.3.10-rc.7 (2026-11-28)
 
 - Fixed: the download was unintentionally about twice the size in 0.3.10-rc.6.
