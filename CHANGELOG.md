@@ -21,6 +21,10 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.9 (2026-12-03)
+
+- New (experimental): Own-link mode — an early, opt-in way for OpenDash to connect to the car screen on its own. It is in Settings and off by default; a preview for testing, it does not work on every car yet.
+
 ### 0.3.10-rc.8 (2026-12-01)
 
 - New: the speed and speed-limit bubble snaps flush to the screen's edges and corners when you drop it near one, instead of floating loose.
