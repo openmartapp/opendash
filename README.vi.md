@@ -6,8 +6,8 @@
 
 OpenDash là app Android của OpenMart, tải miễn phí, có bản trả phí (mã bản quyền). Trên điện thoại cài tiếng Việt, app có tên **Táp
 Lô**, còn app đi kèm Dash Player có tên **Kênh Xe**. Táp Lô chạy các app bạn chọn trong màn hình ảo
-(qua [Shizuku](https://shizuku.rikka.app/), không cần root) hoặc hiện nội dung riêng của nó
-(YouTube, thư viện media, website), ghép chúng thành một khung hình và hiện lên màn hình xe; chạm
+(qua Gỡ lỗi không dây, ghép đôi ngay trong app: không cần root hay máy tính) hoặc hiện nội dung
+riêng của nó (YouTube, thư viện media, website), ghép chúng thành một khung hình và hiện lên màn hình xe; chạm
 trên màn hình xe sẽ tới đúng app.
 
 Kho này chứa các bản phát hành và hướng dẫn sử dụng của Táp Lô. Táp Lô không phải mã nguồn mở.
@@ -25,7 +25,7 @@ Ba chế độ hiển thị, mỗi chế độ giữ cấu hình riêng:
 | --- | --- | --- |
 | **Trực tiếp** (mặc định) | YouTube hoặc thư viện media, vẽ thẳng lên màn hình xe cho hình mượt nhất, kèm tốc độ, giới hạn tốc độ và hướng rẽ kế tiếp | Không cần gì thêm |
 | **Built-in** | Tối đa 4 ô với nội dung riêng của Táp Lô: website, trình phát media, trang làm cho Táp Lô | Không cần gì thêm: app ngân hàng (vốn không chạy khi bật gỡ lỗi) vẫn dùng được |
-| **Màn hình ảo** | Tối đa 4 app đã cài trên máy, mỗi app vừa với ô của nó | Shizuku, khởi động bằng Gỡ lỗi không dây hoặc root |
+| **Màn hình ảo** | Tối đa 4 app đã cài trên máy, mỗi app vừa với ô của nó | Gỡ lỗi không dây, ghép đôi một lần với Táp Lô (không cần máy tính hay app khác) |
 
 - **Bố cục:** toàn màn hình, chia đôi ngang, chia đôi dọc, 1 lớn + 2 nhỏ, hoặc 2 × 2; đổi cỡ hoặc
   ẩn ô ngay trên điện thoại hoặc trên xe.
@@ -49,7 +49,7 @@ Ba chế độ hiển thị, mỗi chế độ giữ cấu hình riêng:
 - Android 11 trở lên.
 - Android Auto, bật chế độ nhà phát triển và **Nguồn không xác định** (Táp Lô không có trên Play Store).
 - Xe hoặc đầu màn hình có Android Auto (có dây hoặc không dây), hoặc Desktop Head Unit của Google để thử.
-- Chỉ chế độ Màn hình ảo: [Shizuku](https://shizuku.rikka.app/) 11 trở lên.
+- Chỉ chế độ Màn hình ảo: bật Gỡ lỗi không dây, ghép đôi một lần với Táp Lô trong hướng dẫn cài đặt.
 
 ## Cài đặt
 
@@ -88,7 +88,7 @@ cho nhà phát triển. Táp Lô dùng các quyền như sau:
 - **Hiển thị trên ứng dụng khác** (không bắt buộc): chỉ để mở chỉ đường khi bạn yêu cầu trên xe,
   bằng một cửa sổ trong suốt 1 điểm ảnh trong chốc lát.
 - **Nhật ký:** nằm trên máy. Cài đặt › Xuất nhật ký tạo một file để bạn tự chọn gửi đi; file có
-  nhật ký của Táp Lô, model điện thoại và phiên bản Android, Android Auto, Shizuku.
+  nhật ký của Táp Lô, model điện thoại và phiên bản Android và Android Auto.
 
 ## Cộng đồng
 

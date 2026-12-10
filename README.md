@@ -5,7 +5,7 @@
 **Your phone's apps and views on the car screen, side by side, through Android Auto.**
 
 OpenDash is an Android app by OpenMart, free to download, with a paid version (a licence code). It runs the apps you choose in virtual displays (through
-[Shizuku](https://shizuku.rikka.app/), no root) or shows its own views (YouTube, a media library,
+its own Wireless debugging pairing: no root, no computer) or shows its own views (YouTube, a media library,
 websites), puts them together in one frame and shows that frame on the car screen, with touch from
 the car going to the right app.
 
@@ -24,7 +24,7 @@ Three display modes, each with its own setup:
 | --- | --- | --- |
 | **Direct** (default) | YouTube or the media library, drawn straight onto the car screen for the smoothest picture, with the speed, the speed limit and the next turn | Nothing extra |
 | **Built-in** | Up to 4 of OpenDash's own views: websites, a media player, pages made for OpenDash | Nothing extra: banking apps that refuse to run with debugging on keep working |
-| **Virtual displays** | Up to 4 of your installed apps, each laid out for its cell | Shizuku, started with Wireless debugging or root |
+| **Virtual displays** | Up to 4 of your installed apps, each laid out for its cell | Wireless debugging, paired once with OpenDash (no computer, no other app) |
 
 - **Layouts:** full screen, side by side, stacked, 1 large + 2 small, or 2 × 2; cells can be resized
   or hidden, on the phone or the car.
@@ -48,7 +48,7 @@ tried on. Reports from real cars and head units are very welcome.
 - Android 11 or newer.
 - Android Auto, with its developer mode and **Unknown sources** on (OpenDash is not on the Play Store).
 - A car or head unit with Android Auto (wired or wireless), or Google's Desktop Head Unit to try it.
-- Virtual-display mode only: [Shizuku](https://shizuku.rikka.app/) 11 or newer.
+- Virtual-display mode only: Wireless debugging on, paired once with OpenDash in its setup guide.
 
 ## Install
 
@@ -90,7 +90,7 @@ its developers. What it does with the permissions it asks for:
 - **Display over other apps** (optional): only to open directions asked for on the car, with a
   1-pixel clear window for a moment.
 - **Logs:** kept on the phone. Settings › Export log makes a file you can choose to share; it holds
-  OpenDash's log and your phone's model and Android, Android Auto and Shizuku versions.
+  OpenDash's log and your phone's model and Android and Android Auto versions.
 
 ## Community
 

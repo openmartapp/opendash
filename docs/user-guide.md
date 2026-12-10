@@ -16,8 +16,14 @@ brings them back.
 | Mode | What the car shows | Good for |
 | --- | --- | --- |
 | **Direct** (default) | YouTube or the media library, full screen, with the speed and the next turn | Videos and music with the smoothest picture |
-| **Built-in** | Up to 4 cells with OpenDash's views: websites, the media player, pages made for OpenDash | Several things at once without Shizuku |
-| **Virtual displays** | Up to 4 cells with your installed apps | Your own apps side by side (needs Shizuku) |
+| **Built-in** | Up to 4 cells with OpenDash's views: websites, the media player, pages made for OpenDash | Several things at once without debugging |
+| **Virtual displays** | Up to 4 cells with your installed apps | Your own apps side by side (needs Wireless debugging, paired once) |
+| **Replace AA** (experimental) | OpenDash in Android Auto's place on the car screen, with its own app launcher and taskbar | Trying OpenDash without the phone's Android Auto |
+
+In Replace AA mode, Android Auto itself must be off on the phone: the setup card's **Turn off**
+button, or Settings › **Turn off the phone's Android Auto**, turns it off; switch that setting off
+to turn Android Auto back on (both need the Wireless debugging pairing from the install guide).
+The full guide for this mode: [`replace-aa.md`](replace-aa.md).
 
 ## Direct mode: YouTube and the media library on the car
 
@@ -110,7 +116,7 @@ brings them back.
 - Pick a layout: **Full**, **Side by side**, **Stacked**, **1 + 2** or **2 × 2**. There is also
   **Map and video**: a map on the driver's side and the YouTube video on the passenger's. In
   virtual-display mode the map is your navigation app (Google Maps if you have it); in built-in mode,
-  which needs no Shizuku and no debugging, it is Google Maps' website. While it plays, the phone's
+  which needs no pairing and no debugging, it is Google Maps' website. While it plays, the phone's
   home screen shows the video's controls. Set the driver's side in Settings › **Driver on the right**; the two
   halves swap without restarting either one. The same choice is in the car's **Layout** list.
 - Drag the grey handle on the line between two cells to resize them; drag past about a fifth of

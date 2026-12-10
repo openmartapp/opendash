@@ -3,19 +3,19 @@
 [English](../troubleshooting.md) | **Tiếng Việt**
 
 Để gửi một báo lỗi có ích, mở Táp Lô › Cài đặt (bánh răng) › **Xuất nhật ký** ngay sau khi lỗi xảy ra và
-gửi file đó. File có nhật ký gần đây của Táp Lô, model điện thoại và phiên bản Android, Android Auto,
-Shizuku. Báo lỗi tại [Issues](../../../../issues), viết tiếng Việt hay tiếng Anh đều được.
+gửi file đó. File có nhật ký gần đây của Táp Lô, model điện thoại và phiên bản Android, Android
+Auto. Báo lỗi tại [Issues](../../../../issues), viết tiếng Việt hay tiếng Anh đều được.
 
 ## Thiết lập
 
-**"Khởi động Shizuku" không được đánh dấu sau khi khởi động lại máy.** Shizuku dừng mỗi lần điện thoại
-khởi động lại. Bật Gỡ lỗi không dây, nối Wi-Fi, mở Shizuku và chạm Khởi động.
+**App của bạn không mở trong các ô sau khi khởi động lại máy.** Sau khi điện thoại khởi động lại, Táp Lô
+cần Wi-Fi một lần: nối Wi-Fi, bật Gỡ lỗi không dây, rồi mở Táp Lô. Nó tự kết nối lại; không cần ghép đôi lại.
 
-**Gỡ lỗi không dây tự tắt.** Nó cần Wi-Fi và tự tắt khi mất Wi-Fi hoặc đổi mạng. Bật lại (và cho phép
-mạng đó) trước khi khởi động Shizuku.
+**Gỡ lỗi không dây tự tắt.** Nó cần Wi-Fi và tự tắt khi mất Wi-Fi hoặc đổi mạng. Khi Táp Lô đã kết nối
+thì vẫn chạy khi không có Wi-Fi; để kết nối lại sau khi khởi động lại máy, bật lại nó (và cho phép mạng đó).
 
-**"Cho phép Táp Lô" báo bị từ chối.** Trước đó bạn đã chọn Từ chối. Mở Shizuku › Ứng dụng được ủy quyền
-và bật Táp Lô.
+**Ghép đôi không được.** Mã chỉ dùng được khi hộp thoại "Ghép nối thiết bị bằng mã ghép nối" đang mở. Mở
+lại hộp thoại, bấm **Ghép đôi** trong hướng dẫn cài đặt của Táp Lô và nhập mã 6 số mới vào thông báo của Táp Lô.
 
 **Cài hoặc cập nhật thì hiện "Nên quét ứng dụng".** Google Play Protect hỏi về app nó chưa thấy, và mỗi
 bản mới của Táp Lô hay Kênh Xe đều mới với nó. Chạm **Quét ứng dụng**, hoặc **Chi tiết khác** › **Cài
@@ -27,7 +27,7 @@ hiệu hoá không hiện.
 ## Android Auto
 
 **Táp Lô không có trong danh sách app trên xe.** Bật chế độ nhà phát triển và **Nguồn không xác định**
-của Android Auto ([hướng dẫn cài đặt](install.md), bước 7), rồi ngắt và kết nối lại xe. Nếu vẫn không thấy,
+của Android Auto ([hướng dẫn cài đặt](install.md), bước 5), rồi ngắt và kết nối lại xe. Nếu vẫn không thấy,
 bật Táp Lô › Cài đặt › **Chế độ tương thích** rồi kết nối lại: trên một số máy, Android Auto chỉ hiện Táp Lô
 theo cách này.
 
@@ -87,7 +87,7 @@ nắng chiếu cũng làm máy nóng thêm: dùng cáp và đặt máy ở giá 
 
 **Kênh Xe không có trong các app media của Android Auto.** Cài `dashplayer-<phiên bản>.apk` từ cùng bản
 phát hành với Táp Lô: Kênh Xe chỉ làm việc với Táp Lô được ký cùng khoá. Có thể cần kết nối lại xe, và
-phải bật Nguồn không xác định ([hướng dẫn cài đặt](install.md), bước 7).
+phải bật Nguồn không xác định ([hướng dẫn cài đặt](install.md), bước 5).
 
 **Thẻ media hiện "Mở Táp Lô trên xe".** Kênh Xe chỉ chuyển lệnh: mở Táp Lô trên màn hình xe một lần, sau
 đó thẻ media và nút vô lăng điều khiển được.

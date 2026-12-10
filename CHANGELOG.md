@@ -21,6 +21,13 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.10 (2026-12-10)
+
+- New (experimental): Replace AA mode, which grows out of Own-link mode. OpenDash takes the car screen in place of Android Auto, with a launcher of all your phone's apps, a taskbar to pin them, and the time, battery and signal. OpenDash's YouTube and media player play through the car's speakers. Choose it in the setup guide; the Replace AA guide walks through it.
+- New: apps in cells no longer use the Shizuku app; a one-time setup in the setup guide replaces it.
+- New: debugging is on only while OpenDash is in use, so banking apps that refuse to run with debugging on work the rest of the time.
+- Fixed: closing an app in a cell could crash OpenDash.
+
 ### 0.3.10-rc.9 (2026-12-03)
 
 - New (experimental): Own-link mode — an early, opt-in way for OpenDash to connect to the car screen on its own. It is in Settings and off by default; a preview for testing, it does not work on every car yet.

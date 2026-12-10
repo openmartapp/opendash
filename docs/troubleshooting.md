@@ -4,19 +4,22 @@
 
 To send a useful bug report, open OpenDash › Settings (gear) › **Export log** right after the
 problem happens and send the file. It includes OpenDash's recent log from every process and your
-phone model and Android, Android Auto and Shizuku versions. With a computer, `adb logcat -s OpenDash`
+phone model and Android and Android Auto versions. With a computer, `adb logcat -s OpenDash`
 shows the same log live.
 
 ## Setup
 
-**"Start Shizuku" stays unticked after a restart.** Shizuku stops whenever the phone restarts. Make
-sure Wireless debugging is on and the phone is on Wi-Fi, open Shizuku and tap **Start**.
+**Your apps do not open in the cells after a restart.** After the phone restarts, OpenDash needs
+Wi-Fi once: connect to Wi-Fi, make sure Wireless debugging is on, then open OpenDash. It reconnects
+by itself; you do not need to pair again.
 
 **Wireless debugging turns itself off.** It needs a Wi-Fi connection and turns off when Wi-Fi
-drops or you change networks. Turn it back on (and allow the network) before starting Shizuku.
+drops or you change networks. Once OpenDash is connected it keeps working without Wi-Fi; to connect
+again after a restart, turn it back on (and allow the network).
 
-**"Allow OpenDash" shows permission denied.** You chose Deny earlier. Open Shizuku › Authorized
-applications and turn OpenDash on.
+**Pairing fails.** The code is valid only while the "Pair device with pairing code" dialog is open.
+Open the dialog again, tap **Pair** in OpenDash's setup guide and type the new 6-digit code into
+OpenDash's notification.
 
 **Installing or updating shows "App scan recommended".** Google Play Protect asks about apps it has
 not seen, and each new version of OpenDash or Dash Player is new to it. Tap **Scan app**, or **More
@@ -28,7 +31,7 @@ disabled (Settings › Apps › the app › Enable) do not appear.
 ## Android Auto
 
 **OpenDash is not in the car's app launcher.** Turn on Android Auto developer mode and **Unknown
-sources** (install guide, step 7), then disconnect and reconnect the car. If it is still missing,
+sources** (install guide, step 5), then disconnect and reconnect the car. If it is still missing,
 turn on OpenDash › Settings › **Compatibility mode** and reconnect: on some phones Android Auto lists
 OpenDash only that way.
 
@@ -114,7 +117,7 @@ ventilated holder help.
 
 **Dash Player is not in Android Auto's media apps.** Install `dashplayer-<version>.apk` from the
 same release as OpenDash: Dash Player only works with an OpenDash signed alike. Android Auto may need
-a reconnect to list it, and "Unknown sources" on (install guide, step 7).
+a reconnect to list it, and "Unknown sources" on (install guide, step 5).
 
 **The media card says "Open OpenDash on the car".** Dash Player only passes things on: open
 OpenDash on the car screen once, then the card and the steering-wheel keys control it.

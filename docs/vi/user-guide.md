@@ -16,8 +16,14 @@ mọi thứ vẫn như cũ.
 | Chế độ | Màn hình xe hiện gì | Hợp với |
 | --- | --- | --- |
 | **Trực tiếp** (mặc định) | YouTube hoặc thư viện media, toàn màn hình, kèm tốc độ và hướng rẽ kế tiếp | Xem video, nghe nhạc với hình mượt nhất |
-| **Built-in** | Tối đa 4 ô với nội dung của Táp Lô: website, trình phát media, trang làm cho Táp Lô | Nhiều thứ cùng lúc mà không cần Shizuku |
-| **Màn hình ảo** | Tối đa 4 ô với app đã cài trên máy | Đặt các app của bạn cạnh nhau (cần Shizuku) |
+| **Built-in** | Tối đa 4 ô với nội dung của Táp Lô: website, trình phát media, trang làm cho Táp Lô | Nhiều thứ cùng lúc mà không cần gỡ lỗi |
+| **Màn hình ảo** | Tối đa 4 ô với app đã cài trên máy | Đặt các app của bạn cạnh nhau (cần Gỡ lỗi không dây, ghép đôi một lần) |
+| **Thay thế AA** (thử nghiệm) | Táp Lô thay chỗ Android Auto trên màn hình xe, với trình mở app và thanh tác vụ riêng | Dùng Táp Lô mà không cần Android Auto của điện thoại |
+
+Ở chế độ Thay thế AA, cần tắt Android Auto trên điện thoại: nút **Tắt** trong thẻ Thiết lập, hoặc
+Cài đặt › **Tắt Android Auto gốc**; gạt công tắc đó về tắt để bật lại Android Auto (cả hai cần ghép
+đôi Gỡ lỗi không dây trong hướng dẫn cài đặt). Hướng dẫn đầy đủ cho chế độ này:
+[`replace-aa.md`](replace-aa.md).
 
 ## Chế độ Trực tiếp: YouTube và thư viện media trên xe
 
@@ -101,7 +107,7 @@ mọi thứ vẫn như cũ.
   **Website & media** (Built-in: website phổ biến và của bạn, thư viện media, stream và file bạn đã thêm).
 - Chọn bố cục: **Toàn màn hình**, **Chia đôi ngang**, **Chia đôi dọc**, **1 + 2** hoặc **2 × 2**. Còn có
   **Bản đồ và video**: bản đồ ở phía tài xế, video YouTube ở phía hành khách. Ở chế độ Màn hình ảo, bản
-  đồ là ứng dụng dẫn đường của bạn (Google Maps nếu có); ở chế độ Built-in, không cần Shizuku và không
+  đồ là ứng dụng dẫn đường của bạn (Google Maps nếu có); ở chế độ Built-in, không cần ghép đôi và không
   cần bật gỡ lỗi, đó là trang web Google Maps. Khi đang phát, màn hình chính của điện thoại có nút điều
   khiển video. Chọn bên tài xế ở Cài đặt › **Tay lái bên phải**; hai nửa đổi chỗ mà không phải khởi động lại.
   Lựa chọn này cũng có trong danh sách **Bố cục** trên xe.

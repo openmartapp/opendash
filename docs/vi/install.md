@@ -21,16 +21,11 @@ hình riêng; Android Auto liệt kê nó trong các app media với tên **Kên
 Trên điện thoại cài tiếng Việt, hai app có tên **Táp Lô** (OpenDash) và **Kênh Xe** (Dash Player):
 những từ mà nhận dạng giọng nói tiếng Việt của Google nghe tốt.
 
-Bước 2 tới 6 chỉ cần cho chế độ **Màn hình ảo** (app đã cài trong các ô). Với chế độ **Trực tiếp**
-(YouTube, mặc định) và **Built-in**, chuyển thẳng tới bước 7.
+Bước 2 tới 4 chỉ cần cho chế độ **Màn hình ảo** (app đã cài trong các ô) và cho công tắc "Android Auto
+của điện thoại" ở chế độ **Thay thế AA**. Với chế độ **Trực tiếp** (YouTube, mặc định) và **Built-in**,
+chuyển thẳng tới bước 5.
 
-## 2. Cài Shizuku
-
-Shizuku cho Táp Lô quyền tạo màn hình ảo mà không cần root. Cài từ
-[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) hoặc
-[GitHub](https://github.com/RikkaApps/Shizuku/releases) (nút **Tải Shizuku** trong Táp Lô mở trang tải).
-
-## 3. Bật Tùy chọn nhà phát triển
+## 2. Bật Tùy chọn nhà phát triển
 
 Cài đặt › Giới thiệu về điện thoại › chạm **Số hiệu bản tạo** (Build number) 7 lần (nhập mã PIN nếu được hỏi).
 
@@ -40,26 +35,22 @@ Cài đặt › Giới thiệu về điện thoại › chạm **Số hiệu b�
 | Samsung | Cài đặt › Thông tin điện thoại › Thông tin phần mềm |
 | Xiaomi, Redmi, POCO | Cài đặt › Giới thiệu điện thoại › chạm **Phiên bản MIUI** / **Phiên bản HĐH** |
 
-## 4. Bật Gỡ lỗi không dây
+## 3. Bật Gỡ lỗi không dây
 
 Cài đặt › Hệ thống › Tùy chọn nhà phát triển › **Gỡ lỗi không dây** › bật, và cho phép trên mạng Wi-Fi
 của bạn. Điện thoại phải nối Wi-Fi (mạng nào cũng được, không cần internet).
 
-## 5. Khởi động Shizuku
+## 4. Ghép đôi Táp Lô với Gỡ lỗi không dây
 
-Mở Shizuku › **Khởi động qua Gỡ lỗi không dây** (Start via Wireless debugging) › **Ghép nối** (Pairing), rồi làm theo hướng dẫn: Shizuku nhờ
-bạn mở "Ghép nối thiết bị bằng mã ghép nối" trong Gỡ lỗi không dây và gõ mã vào thông báo của
-Shizuku. Chỉ cần ghép nối một lần; sau đó chạm **Khởi động** (Start).
+Trong hướng dẫn cài đặt của Táp Lô, bấm **Ghép đôi**: Táp Lô hiện một thông báo. Trong Tùy chọn nhà phát
+triển › Gỡ lỗi không dây, bấm **Ghép nối thiết bị bằng mã ghép nối**, rồi nhập mã 6 số vào ô trả lời
+trong thông báo của Táp Lô. Chỉ cần ghép đôi một lần; không cần máy tính hay app nào khác. Sau đó
+hướng dẫn cài đặt tự đánh dấu bước này.
 
-Shizuku dừng mỗi khi điện thoại khởi động lại. Sau mỗi lần khởi động lại, mở Shizuku và chạm **Khởi
-động** (lúc đó Gỡ lỗi không dây phải bật và điện thoại phải nối Wi-Fi). Nếu máy đã root, Shizuku có thể
-tự khởi động.
+Sau khi ghép đôi, Táp Lô vẫn chạy khi không có Wi-Fi. Sau khi điện thoại khởi động lại, cần Wi-Fi một
+lần (Android chỉ bật Gỡ lỗi không dây khi có Wi-Fi); rồi mở Táp Lô, nó tự kết nối lại.
 
-## 6. Cho phép Táp Lô
-
-Trong Táp Lô, chạm **Cấp quyền** và chọn **Luôn cho phép** (Allow all the time). Thẻ thiết lập sẽ hiện "Đã kết nối service".
-
-## 7. Hiện Táp Lô trong Android Auto
+## 5. Hiện Táp Lô trong Android Auto
 
 Android Auto chỉ hiện app ngoài Play Store khi bật chế độ nhà phát triển:
 
@@ -73,7 +64,7 @@ Cập nhật Android Auto nếu phiên bản cũ hơn 17.
 Nếu kết nối lại mà Táp Lô vẫn không có trong danh sách app trên xe, bật Táp Lô › Cài đặt › **Chế độ tương
 thích** rồi kết nối lại lần nữa ([hướng dẫn sử dụng](user-guide.md)).
 
-## 8. Chọn nội dung và kết nối xe
+## 6. Chọn nội dung và kết nối xe
 
 Trong Táp Lô, chọn chế độ hiển thị ở Cài đặt. Ở chế độ Màn hình ảo hoặc Built-in, chọn bố cục và app
 hoặc nội dung cho từng ô. Rồi kết nối xe (cáp hoặc không dây), mở danh sách app trên màn hình xe và
