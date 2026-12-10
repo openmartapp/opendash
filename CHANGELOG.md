@@ -21,6 +21,11 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.12 (2026-12-10)
+
+- New: once paired for debugging, OpenDash can install its updates by itself, with no installer to open, and it stays on Android Auto. KingInstaller and the phone's installer are still there to choose.
+- New: if Android Auto may not list OpenDash because of how it was installed, OpenDash offers to reinstall itself. Your settings stay.
+
 ### 0.3.10-rc.11 (2026-12-10)
 
 - New: a display mode you have not set up yet opens with the map and the video side by side, instead of an empty car screen. After that, OpenDash opens what you left on the screen.
