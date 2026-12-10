@@ -21,6 +21,10 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.14 (2026-12-10)
+
+- Fixed: USB debugging you turn off stays off. OpenDash turns it on again only when you open it or connect to the car.
+
 ### 0.3.10-rc.13 (2026-12-10)
 
 - New: while the car shows OpenDash, the phone shows the same screen and works the same: apps can be scrolled and dragged, and the split moved, from the phone too.
