@@ -21,6 +21,12 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.13 (2026-12-10)
+
+- New: while the car shows OpenDash, the phone shows the same screen and works the same: apps can be scrolled and dragged, and the split moved, from the phone too.
+- Fixed: on head units that OpenDash drives itself, the split between apps can be dragged again, and touches land where the finger is.
+- Fixed: switching apps from the taskbar on the car is quicker and steadier: an app already on screen is not opened again, and a new one opens in the part last touched.
+
 ### 0.3.10-rc.12 (2026-12-10)
 
 - New: once paired for debugging, OpenDash can install its updates by itself, with no installer to open, and it stays on Android Auto. KingInstaller and the phone's installer are still there to choose.
