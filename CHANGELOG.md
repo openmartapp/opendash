@@ -21,6 +21,10 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.11 (2026-12-10)
+
+- New: a display mode you have not set up yet opens with the map and the video side by side, instead of an empty car screen. After that, OpenDash opens what you left on the screen.
+
 ### 0.3.10-rc.10 (2026-12-10)
 
 - New (experimental): Replace AA mode, which grows out of Own-link mode. OpenDash takes the car screen in place of Android Auto, with a launcher of all your phone's apps, a taskbar to pin them, and the time, battery and signal. OpenDash's YouTube and media player play through the car's speakers. Choose it in the setup guide; the Replace AA guide walks through it.

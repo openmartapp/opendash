@@ -110,7 +110,8 @@ Cài đặt › **Tắt Android Auto gốc**; gạt công tắc đó về tắt 
   đồ là ứng dụng dẫn đường của bạn (Google Maps nếu có); ở chế độ Built-in, không cần ghép đôi và không
   cần bật gỡ lỗi, đó là trang web Google Maps. Khi đang phát, màn hình chính của điện thoại có nút điều
   khiển video. Chọn bên tài xế ở Cài đặt › **Tay lái bên phải**; hai nửa đổi chỗ mà không phải khởi động lại.
-  Lựa chọn này cũng có trong danh sách **Bố cục** trên xe.
+  Lựa chọn này cũng có trong danh sách **Bố cục** trên xe. Chế độ bạn chưa thiết lập sẽ mở sẵn **Bản đồ và
+  video**; từ đó về sau, Táp Lô mở lại đúng những gì bạn để lại trên màn hình.
 - Kéo tay nắm xám trên đường chia giữa hai ô để đổi cỡ; kéo quá khoảng một phần năm màn hình để ẩn
   một ô ("**Thả tay để ẩn ô này**"), và kéo tay nắm từ mép màn hình vào để hiện lại.
 - Tự tạo bố cục riêng: dưới mỗi ô, **Chia hàng** hoặc **Chia cột** thêm một ô mới bên cạnh hoặc bên
