@@ -21,6 +21,10 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.15 (2026-12-10)
+
+- New: a list button in the YouTube player shows related videos while one plays; tap one to play it. At the end of a video the next one still starts by itself.
+
 ### 0.3.10-rc.14 (2026-12-10)
 
 - Fixed: USB debugging you turn off stays off. OpenDash turns it on again only when you open it or connect to the car.
