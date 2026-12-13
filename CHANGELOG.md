@@ -21,6 +21,15 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.16 (2026-12-13)
+
+- Fixed: in Replace AA mode, the sound of apps opened on the car screen (such as the YouTube app) plays in the car instead of on the phone.
+- Fixed: with "Keep apps running with the screen off", apps on the car screen in Replace AA mode keep running when the phone's screen turns off.
+- Fixed: when the car is gone, YouTube in OpenDash stops and the apps opened for the car close, instead of playing on.
+- Changed: with no car connected, the phone's preview loads YouTube but waits for you to press Play.
+- Fixed: the handle that resizes the split stays in the middle of the line, where the car screen does not hide it; the menu button sits just above it.
+- Fixed: the YouTube player's buttons line up and have the same size.
+
 ### 0.3.10-rc.15 (2026-12-10)
 
 - New: a list button in the YouTube player shows related videos while one plays; tap one to play it. At the end of a video the next one still starts by itself.
