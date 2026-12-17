@@ -180,7 +180,7 @@ Chạm 🎤 ở trên cùng màn hình xe rồi nói. Cài đặt, bộ lệnh v
 | **Tốc độ khung hình tối đa** | Thấp hơn thì đỡ tốn pin, máy mát hơn |
 | **Cho video giữ màn hình điện thoại sáng** | Tắt (nên dùng): màn hình điện thoại tự tắt như thường trong khi video vẫn phát trên xe |
 | **Nút trên điện thoại và remote**, **Thiết lập nút** | Xem [Nút](#nút-trên-xe-điện-thoại-hoặc-remote) |
-| **Giữ app chạy khi tắt màn hình** | Cho máy tạm dừng màn hình ảo khi tắt màn hình |
+| **Giữ app chạy khi tắt màn hình** | Mặc định bật: khi xe đang hiện Táp Lô, màn hình điện thoại tối đi thay vì tắt, nên app vẫn chạy và nhận chạm từ xe |
 | **App yêu thích** | App đứng đầu trong danh sách chọn |
 | **Nguồn tốc độ**, **Xe phía trước** | Tốc độ, giới hạn và khoảng cách xe phía trước lấy từ đâu, theo thứ tự |
 | **Cỡ bong bóng tốc độ** | Nhỏ, vừa, to (mặc định) hoặc rất to, trên video YouTube |

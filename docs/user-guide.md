@@ -190,7 +190,7 @@ Tap 🎤 at the top of the car screen and speak. Settings, the rules and how to 
 | **Maximum frame rate** | Lower saves battery and keeps the phone cooler |
 | **Let videos keep the phone screen on** | Off (recommended): the phone screen times out while videos keep playing on the car |
 | **Buttons on the phone and remotes**, **Set up buttons** | See [Buttons](#buttons-on-the-car-the-phone-or-a-remote) |
-| **Keep apps running with the screen off** | For phones that pause virtual displays when the screen turns off |
+| **Keep apps running with the screen off** | On by default: while the car shows OpenDash, the phone screen goes dark instead of off, so the apps keep running and take the car's touches |
 | **Favorite apps** | Apps shown first in the pickers |
 | **Speed sources**, **Vehicle ahead** | Where the speed, limit and distance ahead come from, in order |
 | **Speed bubble size** | Small, medium, large (default) or very large, over the YouTube video |

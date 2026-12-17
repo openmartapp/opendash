@@ -21,6 +21,12 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.17 (2026-12-17)
+
+- Fixed: on Android 13–16, apps on the car screen (such as Google Maps) keep running and take the car's touches when the phone is locked, instead of stopping behind the lock screen (Replace AA and Virtual displays modes).
+- Changed: "Keep apps running with the screen off" is now on by default, also for those who had it off.
+- Fixed: a cell that shows content again loses its "paused" or "blocks screen projection" card.
+
 ### 0.3.10-rc.16 (2026-12-13)
 
 - Fixed: in Replace AA mode, the sound of apps opened on the car screen (such as the YouTube app) plays in the car instead of on the phone.

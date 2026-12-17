@@ -139,9 +139,9 @@ Shorts) được hiện đứng, có viền.
 **Cỡ chữ và biểu tượng**.
 
 **Các ô hiện "Tạm dừng khi điện thoại khoá".** Một số máy tắt hoặc làm đen màn hình ảo của Táp Lô khi
-khoá máy (thấy trên Android 17 và một số máy Samsung chạy Android 16). App chạy tiếp khi mở khoá. Bật Cài
-đặt › **Giữ app chạy khi tắt màn hình**: khi xe đang hiện Táp Lô, nút nguồn (hoặc hết thời gian chờ) sẽ
-làm tối màn hình điện thoại thay vì tắt hẳn, nên app vẫn chạy. Bấm nút nguồn để dùng lại điện thoại; màn
+khoá máy (thấy trên Android 17 và một số máy Samsung chạy Android 16). App chạy tiếp khi mở khoá. Kiểm tra Cài
+đặt › **Giữ app chạy khi tắt màn hình** đang bật (mặc định là bật): khi xe đang hiện Táp Lô, nút nguồn (hoặc hết thời gian chờ) sẽ
+làm tối màn hình điện thoại thay vì tắt hẳn, nên app vẫn chạy và màn xe vẫn nhận chạm. Bấm nút nguồn để dùng lại điện thoại; màn
 hình khoá hiện như thường. Khi ngắt kết nối xe, điện thoại trở lại bình thường.
 
 **Màn hình điện thoại cứ sáng khi một ô đang phát video.** Website đang phát video xin Android giữ màn

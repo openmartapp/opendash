@@ -171,9 +171,9 @@ cell size. Change it for every cell in Settings › **Text and icon size**.
 
 **Cells show "Paused while the phone is locked".** Some phones turn OpenDash's displays off, or
 show them black, while the phone is locked: seen on Android 17 and on some Samsung
-phones with Android 16. The apps continue when you unlock the phone. Turn on Settings › **Keep apps running with the
-screen off**: while the car shows OpenDash, the power key (or the screen timeout) then darkens the
-phone screen instead of turning it off, so the apps keep running. Press the power key to see the
+phones with Android 16. The apps continue when you unlock the phone. Check that Settings › **Keep apps running with the
+screen off** is on (it is by default): while the car shows OpenDash, the power key (or the screen timeout) then darkens the
+phone screen instead of turning it off, so the apps keep running and the car's touches reach them. Press the power key to see the
 phone again; the lock screen shows as usual. When the car disconnects, the phone goes back to
 normal.
 
