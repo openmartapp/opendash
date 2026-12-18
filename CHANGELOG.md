@@ -21,6 +21,11 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.20 (2026-12-18)
+
+- Changed: plugging in any cable no longer turns USB debugging on. OpenDash keeps its helper running with debugging off when the phone allows it (checked once, the first time OpenDash turns debugging off), so later drives need no debugging until the phone restarts. Where the phone stops the helper, debugging turns on only once the car needs it, and the car reconnects once.
+- New setting: "Prepare debugging when a cable is plugged in", for a phone used only in the car (off by default).
+
 ### 0.3.10-rc.19 (2026-12-18)
 
 - Fixed: in Replace AA mode, the car stayed on its own sound source (such as the phone's Bluetooth audio) and played nothing from OpenDash. OpenDash now asks the car for its sound, as Android Auto does.
