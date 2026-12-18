@@ -21,6 +21,11 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.18 (2026-12-18)
+
+- Fixed: in Replace AA mode, the car got no sound, or very quiet sound, when the phone's media volume was low or muted. While the car plays the phone's sound, the phone's media volume is at its maximum (the phone's speaker stays quiet, the car's volume knob sets the loudness), and it goes back to what it was after.
+- Fixed: when the car's cable is pulled, the USB or Wireless debugging that OpenDash turned on goes off at once, not a minute later. Debugging that was already on before stays on.
+
 ### 0.3.10-rc.17 (2026-12-17)
 
 - Fixed: on Android 13–16, apps on the car screen (such as Google Maps) keep running and take the car's touches when the phone is locked, instead of stopping behind the lock screen (Replace AA and Virtual displays modes).
