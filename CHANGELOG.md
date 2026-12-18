@@ -21,6 +21,11 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.19 (2026-12-18)
+
+- Fixed: in Replace AA mode, the car stayed on its own sound source (such as the phone's Bluetooth audio) and played nothing from OpenDash. OpenDash now asks the car for its sound, as Android Auto does.
+- Fixed: on Android 13 and later, the car's sound in Replace AA mode no longer goes to the car's Bluetooth instead of OpenDash when the phone is also connected to the car over Bluetooth. Calls, ringtones and alarms stay on the phone.
+
 ### 0.3.10-rc.18 (2026-12-18)
 
 - Fixed: in Replace AA mode, the car got no sound, or very quiet sound, when the phone's media volume was low or muted. While the car plays the phone's sound, the phone's media volume is at its maximum (the phone's speaker stays quiet, the car's volume knob sets the loudness), and it goes back to what it was after.
