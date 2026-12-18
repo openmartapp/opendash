@@ -21,6 +21,10 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10-rc.21 (2026-12-18)
+
+- Fixed: in Replace AA mode the steering wheel's and head unit's buttons did nothing. Media keys now control the player in use: OpenDash's own, or the app in a cell that played last (for that, OpenDash needs notification access, as for directions). The car's arrow and back keys move and go back in OpenDash, and every key can be bound on the Keys page.
+
 ### 0.3.10-rc.20 (2026-12-18)
 
 - Changed: plugging in any cable no longer turns USB debugging on. OpenDash keeps its helper running with debugging off when the phone allows it (checked once, the first time OpenDash turns debugging off), so later drives need no debugging until the phone restarts. Where the phone stops the helper, debugging turns on only once the car needs it, and the car reconnects once.
