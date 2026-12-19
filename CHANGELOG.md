@@ -21,6 +21,18 @@ First public version.
   Vietnamese; directions sent to the navigation app that is guiding.
 - Setup wizard, log export, English and Vietnamese (Táp Lô and Kênh Xe on Vietnamese phones).
 
+### 0.3.10 (2026-12-19)
+
+- New (experimental): Replace AA mode. OpenDash takes the car screen in place of Android Auto, with a launcher of all your phone's apps, a taskbar to pin them, and the time, battery and signal. Apps opened on the car keep running with the phone locked or its screen off, their sound plays through the car's speakers, and the steering wheel's buttons control what plays. Choose it in the setup guide; the Replace AA guide walks through it.
+- New: apps in cells no longer need the Shizuku app; a one-time setup in the setup guide replaces it. Debugging is on only while OpenDash needs it, and plugging in any cable no longer turns it on, so banking apps that refuse to run with debugging on work the rest of the time.
+- New: build your own layout. Split any cell into a new row or column (up to four cells), drag any divider, and hide a cell by shrinking it. A "Map and video" layout puts your navigation app on the driver's side and the video on the passenger's, also without debugging, using Google Maps' website.
+- New: Compatibility mode, for phones where OpenDash does not show in Android Auto's list of apps.
+- New: while the car shows OpenDash, the phone shows the same screen and works the same.
+- New: a card on the phone's home screen shows what plays, with its controls; a list button in the YouTube player shows related videos.
+- New: turn-by-turn directions can come from WazeMod; the speed bubble snaps to the screen's edges; a setting pauses the video while the car moves.
+- New: once paired for debugging, OpenDash installs its updates by itself and stays on Android Auto.
+- Fixed: YouTube or music no longer goes on playing on the phone after the car is gone; with no car connected, the preview waits for you to press Play.
+
 ### 0.3.10-rc.21 (2026-12-18)
 
 - Fixed: in Replace AA mode the steering wheel's and head unit's buttons did nothing. Media keys now control the player in use: OpenDash's own, or the app in a cell that played last (for that, OpenDash needs notification access, as for directions). The car's arrow and back keys move and go back in OpenDash, and every key can be bound on the Keys page.
